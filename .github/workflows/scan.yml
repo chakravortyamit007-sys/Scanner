@@ -1,14 +1,16 @@
+
 name: Swing Scan
 
 on:
   schedule:
-    # 10:30 UTC = 16:00 IST, Mon-Fri (after NSE close at 15:30)
+    # 10:30 UTC = 16:00 IST, Mon-Fri
     - cron: "30 10 * * 1-5"
   workflow_dispatch:
 
 jobs:
   scan:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
 
@@ -17,7 +19,14 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install yfinance pandas requests
+        run: pip install yfinance pandas requests numpy
+
+      - name: Test Telegram connection
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python -c "import os,requests; r=requests.post('https://api.telegram.org/bot'+os.environ['TELEGRAM_BOT_TOKEN']+'/sendMessage',data={'chat_id':os.environ['TELEGRAM_CHAT_ID'],'text':'TEST: Swing scanner Telegram connection working!'},timeout=30); print(r.status_code,r.text); r.raise_for_status(); assert r.json()['ok']"
 
       - name: Run scanner
         env:
