@@ -3,3 +3,4 @@ numpy
 requests
 pyotp
 smartapi-python
+logzero
