@@ -1,0 +1,130 @@
+{
+  "generated_utc": "2026-12-07 12:31 UTC",
+  "data_period": "5y",
+  "years_requested": 5,
+  "strategy": {
+    "max_hold_trading_days": 10,
+    "gap_skip_pct": 2.0,
+    "round_trip_cost_estimate_pct": 0.25,
+    "reward_risk_target": 2.0,
+    "entry": "Next trading session open",
+    "same_day_stop_and_target": "Stop assumed first"
+  },
+  "portfolio": {
+    "initial_capital": 1000000,
+    "final_equity": 886132.67,
+    "net_profit_rupees": -113867.33,
+    "return_pct": -11.39,
+    "max_drawdown_pct": -22.87,
+    "max_drawdown_rupees": 242193.38,
+    "max_positions": 5,
+    "risk_per_trade_pct": 1.0,
+    "max_allocation_per_position_pct": 20.0
+  },
+  "all_independent_signals": {
+    "trades": 312,
+    "win_rate_pct": 40.71,
+    "average_trade_pct": -0.295,
+    "average_win_pct": 6.213,
+    "average_loss_pct": -4.763,
+    "profit_factor": 0.895,
+    "expectancy_R": -0.051
+  },
+  "executed_portfolio_trades": {
+    "trades": 237,
+    "win_rate_pct": 41.77,
+    "average_trade_pct": -0.233,
+    "average_win_pct": 6.026,
+    "average_loss_pct": -4.723,
+    "profit_factor": 0.915,
+    "expectancy_R": -0.042
+  },
+  "last_12_months_executed": {
+    "trades": 18,
+    "win_rate_pct": 50.0,
+    "average_trade_pct": 0.197,
+    "average_win_pct": 3.294,
+    "average_loss_pct": -2.9,
+    "profit_factor": 1.136,
+    "expectancy_R": 0.007
+  },
+  "executed_by_year": {
+    "2022": {
+      "trades": 17,
+      "win_rate_pct": 35.29,
+      "average_trade_pct": -2.792,
+      "average_win_pct": 2.37,
+      "average_loss_pct": -5.607,
+      "profit_factor": 0.231,
+      "expectancy_R": -0.484
+    },
+    "2023": {
+      "trades": 78,
+      "win_rate_pct": 43.59,
+      "average_trade_pct": 0.452,
+      "average_win_pct": 6.931,
+      "average_loss_pct": -4.554,
+      "profit_factor": 1.176,
+      "expectancy_R": 0.074
+    },
+    "2024": {
+      "trades": 72,
+      "win_rate_pct": 36.11,
+      "average_trade_pct": -0.746,
+      "average_win_pct": 7.061,
+      "average_loss_pct": -5.159,
+      "profit_factor": 0.774,
+      "expectancy_R": -0.139
+    },
+    "2025": {
+      "trades": 60,
+      "win_rate_pct": 48.33,
+      "average_trade_pct": 0.423,
+      "average_win_pct": 5.44,
+      "average_loss_pct": -4.271,
+      "profit_factor": 1.192,
+      "expectancy_R": 0.099
+    },
+    "2026": {
+      "trades": 10,
+      "win_rate_pct": 40.0,
+      "average_trade_pct": -1.461,
+      "average_win_pct": 1.335,
+      "average_loss_pct": -3.325,
+      "profit_factor": 0.268,
+      "expectancy_R": -0.347
+    }
+  },
+  "executed_by_market_regime": {
+    "CAUTION": {
+      "trades": 35,
+      "win_rate_pct": 45.71,
+      "average_trade_pct": -0.104,
+      "average_win_pct": 5.837,
+      "average_loss_pct": -5.106,
+      "profit_factor": 0.963,
+      "expectancy_R": -0.015
+    },
+    "RISK_ON": {
+      "trades": 202,
+      "win_rate_pct": 41.09,
+      "average_trade_pct": -0.255,
+      "average_win_pct": 6.062,
+      "average_loss_pct": -4.662,
+      "profit_factor": 0.907,
+      "expectancy_R": -0.046
+    }
+  },
+  "portfolio_trade_status_counts": {
+    "EXECUTED": 237,
+    "SKIPPED_MAX_POSITIONS": 75
+  },
+  "data_warnings": [
+    "Current Nifty 500 membership creates survivorship bias.",
+    "Yahoo Finance data quality and corporate-action adjustments may be imperfect.",
+    "Transaction costs are estimates and may differ from actual broker charges.",
+    "Daily OHLC cannot reveal the exact intraday order of stop and target; stop-first is assumed.",
+    "Portfolio equity is marked using daily closes; open trades at the final date remain marked, not closed."
+  ],
+  "verdict": "No positive historical edge in this test; do not trade these rules without revision."
+}
