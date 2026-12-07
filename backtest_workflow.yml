@@ -1,22 +1,22 @@
-
-name: Weekly Backtest
+name: Daily Backtest
 
 on:
   schedule:
-    # Every Saturday at 08:30 AM IST
-    - cron: "0 3 * * 6"
+    # Every day at 12:00 noon IST (06:30 UTC)
+    - cron: "30 6 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: weekly-backtest
+  group: daily-backtest
   cancel-in-progress: false
 
 jobs:
   backtest:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
 
     steps:
       - name: Checkout repository
@@ -44,7 +44,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: weekly-backtest-reports
+          name: daily-backtest-reports
           path: |
             backtest_stats.json
             backtest_trades.csv
@@ -56,5 +56,5 @@ jobs:
         if: success()
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "Update weekly backtest reports"
+          commit_message: "Update daily backtest reports"
           file_pattern: "backtest_stats.json backtest_trades.csv backtest_equity.csv"
