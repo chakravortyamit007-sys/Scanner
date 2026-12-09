@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-08 07:55 UTC",
+  "generated_utc": "2026-12-09 08:32 UTC",
   "data_period": "5y",
   "years_requested": 5,
   "strategy": {
@@ -19,11 +19,11 @@
   },
   "portfolio": {
     "initial_capital": 1000000,
-    "final_equity": 873628.31,
-    "net_profit_rupees": -126371.69,
+    "final_equity": 873626.3,
+    "net_profit_rupees": -126373.7,
     "return_pct": -12.64,
     "max_drawdown_pct": -22.84,
-    "max_drawdown_rupees": 238631.8,
+    "max_drawdown_rupees": 238633.67,
     "max_positions": 5,
     "risk_per_trade_pct": 1.0,
     "max_allocation_per_position_pct": 20.0
@@ -47,13 +47,13 @@
     "expectancy_R": -0.049
   },
   "last_12_months_executed": {
-    "trades": 18,
-    "win_rate_pct": 50.0,
-    "average_trade_pct": 0.197,
+    "trades": 17,
+    "win_rate_pct": 52.94,
+    "average_trade_pct": 0.379,
     "average_win_pct": 3.294,
-    "average_loss_pct": -2.9,
-    "profit_factor": 1.136,
-    "expectancy_R": 0.007
+    "average_loss_pct": -2.901,
+    "profit_factor": 1.278,
+    "expectancy_R": 0.043
   },
   "executed_by_year": {
     "2022": {
