@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-13 22:07 UTC",
+  "generated_utc": "2026-12-15 02:29 UTC",
   "data_period": "5y",
   "years_requested": 5,
   "strategy": {
@@ -19,11 +19,11 @@
   },
   "portfolio": {
     "initial_capital": 1000000,
-    "final_equity": 862361.29,
-    "net_profit_rupees": -137638.71,
+    "final_equity": 862423.87,
+    "net_profit_rupees": -137576.13,
     "return_pct": -13.76,
     "max_drawdown_pct": -22.79,
-    "max_drawdown_rupees": 236905.89,
+    "max_drawdown_rupees": 236910.55,
     "max_positions": 5,
     "risk_per_trade_pct": 1.0,
     "max_allocation_per_position_pct": 20.0
@@ -59,9 +59,9 @@
     "2022": {
       "trades": 17,
       "win_rate_pct": 35.29,
-      "average_trade_pct": -3.02,
+      "average_trade_pct": -3.015,
       "average_win_pct": 2.37,
-      "average_loss_pct": -5.959,
+      "average_loss_pct": -5.953,
       "profit_factor": 0.217,
       "expectancy_R": -0.513
     },
@@ -115,9 +115,9 @@
     "RISK_ON": {
       "trades": 202,
       "win_rate_pct": 41.09,
-      "average_trade_pct": -0.308,
+      "average_trade_pct": -0.307,
       "average_win_pct": 5.981,
-      "average_loss_pct": -4.694,
+      "average_loss_pct": -4.693,
       "profit_factor": 0.889,
       "expectancy_R": -0.058
     }
@@ -135,9 +135,9 @@
     "stop": {
       "trades": 81,
       "win_rate_pct": 0.0,
-      "average_trade_pct": -6.025,
+      "average_trade_pct": -6.024,
       "average_win_pct": 0.0,
-      "average_loss_pct": -6.025,
+      "average_loss_pct": -6.024,
       "profit_factor": 0.0,
       "expectancy_R": -1.048
     },
