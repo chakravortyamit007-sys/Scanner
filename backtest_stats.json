@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-15 02:29 UTC",
+  "generated_utc": "2026-12-16 02:33 UTC",
   "data_period": "5y",
   "years_requested": 5,
   "strategy": {
@@ -19,11 +19,11 @@
   },
   "portfolio": {
     "initial_capital": 1000000,
-    "final_equity": 862423.87,
-    "net_profit_rupees": -137576.13,
-    "return_pct": -13.76,
-    "max_drawdown_pct": -22.79,
-    "max_drawdown_rupees": 236910.55,
+    "final_equity": 874790.23,
+    "net_profit_rupees": -125209.77,
+    "return_pct": -12.52,
+    "max_drawdown_pct": -22.83,
+    "max_drawdown_rupees": 240245.9,
     "max_positions": 5,
     "risk_per_trade_pct": 1.0,
     "max_allocation_per_position_pct": 20.0
@@ -31,39 +31,39 @@
   "all_independent_signals": {
     "trades": 314,
     "win_rate_pct": 40.45,
-    "average_trade_pct": -0.341,
-    "average_win_pct": 6.159,
-    "average_loss_pct": -4.756,
-    "profit_factor": 0.88,
-    "expectancy_R": -0.062
+    "average_trade_pct": -0.323,
+    "average_win_pct": 6.166,
+    "average_loss_pct": -4.729,
+    "profit_factor": 0.885,
+    "expectancy_R": -0.059
   },
   "executed_portfolio_trades": {
-    "trades": 238,
-    "win_rate_pct": 41.6,
-    "average_trade_pct": -0.295,
-    "average_win_pct": 5.958,
-    "average_loss_pct": -4.748,
-    "profit_factor": 0.894,
-    "expectancy_R": -0.056
+    "trades": 239,
+    "win_rate_pct": 41.84,
+    "average_trade_pct": -0.256,
+    "average_win_pct": 5.939,
+    "average_loss_pct": -4.712,
+    "profit_factor": 0.907,
+    "expectancy_R": -0.049
   },
   "last_12_months_executed": {
-    "trades": 18,
+    "trades": 20,
     "win_rate_pct": 50.0,
-    "average_trade_pct": 0.113,
-    "average_win_pct": 3.294,
-    "average_loss_pct": -3.069,
-    "profit_factor": 1.073,
-    "expectancy_R": -0.018
+    "average_trade_pct": 0.155,
+    "average_win_pct": 3.154,
+    "average_loss_pct": -2.845,
+    "profit_factor": 1.109,
+    "expectancy_R": -0.003
   },
   "executed_by_year": {
     "2022": {
-      "trades": 17,
-      "win_rate_pct": 35.29,
-      "average_trade_pct": -3.015,
-      "average_win_pct": 2.37,
-      "average_loss_pct": -5.953,
-      "profit_factor": 0.217,
-      "expectancy_R": -0.513
+      "trades": 16,
+      "win_rate_pct": 37.5,
+      "average_trade_pct": -2.705,
+      "average_win_pct": 2.736,
+      "average_loss_pct": -5.969,
+      "profit_factor": 0.275,
+      "expectancy_R": -0.469
     },
     "2023": {
       "trades": 78,
@@ -93,33 +93,33 @@
       "expectancy_R": 0.099
     },
     "2026": {
-      "trades": 11,
-      "win_rate_pct": 36.36,
-      "average_trade_pct": -1.729,
-      "average_win_pct": 1.335,
-      "average_loss_pct": -3.481,
-      "profit_factor": 0.219,
-      "expectancy_R": -0.412
+      "trades": 13,
+      "win_rate_pct": 38.46,
+      "average_trade_pct": -1.382,
+      "average_win_pct": 1.446,
+      "average_loss_pct": -3.149,
+      "profit_factor": 0.287,
+      "expectancy_R": -0.327
     }
   },
   "executed_by_market_regime": {
     "CAUTION": {
-      "trades": 36,
-      "win_rate_pct": 44.44,
-      "average_trade_pct": -0.223,
-      "average_win_pct": 5.837,
-      "average_loss_pct": -5.072,
-      "profit_factor": 0.921,
-      "expectancy_R": -0.044
+      "trades": 38,
+      "win_rate_pct": 44.74,
+      "average_trade_pct": -0.184,
+      "average_win_pct": 5.604,
+      "average_loss_pct": -4.869,
+      "profit_factor": 0.932,
+      "expectancy_R": -0.035
     },
     "RISK_ON": {
-      "trades": 202,
-      "win_rate_pct": 41.09,
-      "average_trade_pct": -0.307,
-      "average_win_pct": 5.981,
-      "average_loss_pct": -4.693,
-      "profit_factor": 0.889,
-      "expectancy_R": -0.058
+      "trades": 201,
+      "win_rate_pct": 41.29,
+      "average_trade_pct": -0.269,
+      "average_win_pct": 6.007,
+      "average_loss_pct": -4.684,
+      "profit_factor": 0.902,
+      "expectancy_R": -0.052
     }
   },
   "executed_by_exit_reason": {
@@ -133,11 +133,11 @@
       "expectancy_R": -0.704
     },
     "stop": {
-      "trades": 81,
+      "trades": 80,
       "win_rate_pct": 0.0,
-      "average_trade_pct": -6.024,
+      "average_trade_pct": -6.027,
       "average_win_pct": 0.0,
-      "average_loss_pct": -6.024,
+      "average_loss_pct": -6.027,
       "profit_factor": 0.0,
       "expectancy_R": -1.048
     },
@@ -151,18 +151,18 @@
       "expectancy_R": 1.962
     },
     "time": {
-      "trades": 103,
-      "win_rate_pct": 71.84,
-      "average_trade_pct": 2.316,
+      "trades": 105,
+      "win_rate_pct": 71.43,
+      "average_trade_pct": 2.303,
       "average_win_pct": 4.035,
-      "average_loss_pct": -2.071,
-      "profit_factor": 4.972,
-      "expectancy_R": 0.418
+      "average_loss_pct": -2.029,
+      "profit_factor": 4.971,
+      "expectancy_R": 0.414
     }
   },
   "portfolio_trade_status_counts": {
-    "EXECUTED": 238,
-    "SKIPPED_MAX_POSITIONS": 76
+    "EXECUTED": 239,
+    "SKIPPED_MAX_POSITIONS": 75
   },
   "data_warnings": [
     "Current Nifty 500 membership creates survivorship bias.",
