@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-21 15:58 UTC",
+  "generated_utc": "2026-12-22 14:30 UTC",
   "data_period": "5y",
   "years_requested": 5,
   "strategy": {
@@ -19,23 +19,23 @@
   },
   "portfolio": {
     "initial_capital": 1000000,
-    "final_equity": 895866.53,
-    "net_profit_rupees": -104133.47,
+    "final_equity": 895866.27,
+    "net_profit_rupees": -104133.73,
     "return_pct": -10.41,
     "max_drawdown_pct": -22.85,
-    "max_drawdown_rupees": 247214.07,
+    "max_drawdown_rupees": 247215.54,
     "max_positions": 5,
     "risk_per_trade_pct": 1.0,
     "max_allocation_per_position_pct": 20.0
   },
   "all_independent_signals": {
-    "trades": 315,
-    "win_rate_pct": 40.32,
-    "average_trade_pct": -0.285,
-    "average_win_pct": 6.196,
+    "trades": 316,
+    "win_rate_pct": 40.51,
+    "average_trade_pct": -0.281,
+    "average_win_pct": 6.154,
     "average_loss_pct": -4.662,
-    "profit_factor": 0.898,
-    "expectancy_R": -0.053
+    "profit_factor": 0.899,
+    "expectancy_R": -0.052
   },
   "executed_portfolio_trades": {
     "trades": 237,
@@ -162,7 +162,7 @@
   },
   "portfolio_trade_status_counts": {
     "EXECUTED": 237,
-    "SKIPPED_MAX_POSITIONS": 78
+    "SKIPPED_MAX_POSITIONS": 79
   },
   "data_warnings": [
     "Current Nifty 500 membership creates survivorship bias.",
