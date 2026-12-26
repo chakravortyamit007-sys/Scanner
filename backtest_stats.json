@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25 14:12 UTC",
+  "generated_utc": "2026-12-26 13:37 UTC",
   "data_period": "5y",
   "years_requested": 5,
   "strategy": {
@@ -19,11 +19,11 @@
   },
   "portfolio": {
     "initial_capital": 1000000,
-    "final_equity": 895865.56,
-    "net_profit_rupees": -104134.44,
+    "final_equity": 895865.92,
+    "net_profit_rupees": -104134.08,
     "return_pct": -10.41,
     "max_drawdown_pct": -22.85,
-    "max_drawdown_rupees": 247215.74,
+    "max_drawdown_rupees": 247215.7,
     "max_positions": 5,
     "risk_per_trade_pct": 1.0,
     "max_allocation_per_position_pct": 20.0
