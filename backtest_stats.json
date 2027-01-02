@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31 14:50 UTC",
+  "generated_utc": "2027-01-02 13:59 UTC",
   "data_period": "5y",
   "years_requested": 5,
   "strategy": {
@@ -19,23 +19,23 @@
   },
   "portfolio": {
     "initial_capital": 1000000,
-    "final_equity": 856689.81,
-    "net_profit_rupees": -143310.19,
-    "return_pct": -14.33,
-    "max_drawdown_pct": -22.5,
-    "max_drawdown_rupees": 237800.83,
+    "final_equity": 856644.41,
+    "net_profit_rupees": -143355.59,
+    "return_pct": -14.34,
+    "max_drawdown_pct": -22.51,
+    "max_drawdown_rupees": 237845.04,
     "max_positions": 5,
     "risk_per_trade_pct": 1.0,
     "max_allocation_per_position_pct": 20.0
   },
   "all_independent_signals": {
-    "trades": 319,
-    "win_rate_pct": 40.44,
-    "average_trade_pct": -0.31,
-    "average_win_pct": 6.111,
+    "trades": 318,
+    "win_rate_pct": 40.25,
+    "average_trade_pct": -0.318,
+    "average_win_pct": 6.141,
     "average_loss_pct": -4.67,
-    "profit_factor": 0.888,
-    "expectancy_R": -0.058
+    "profit_factor": 0.886,
+    "expectancy_R": -0.06
   },
   "executed_portfolio_trades": {
     "trades": 241,
@@ -47,13 +47,13 @@
     "expectancy_R": -0.058
   },
   "last_12_months_executed": {
-    "trades": 20,
-    "win_rate_pct": 30.0,
-    "average_trade_pct": -1.96,
+    "trades": 19,
+    "win_rate_pct": 31.58,
+    "average_trade_pct": -1.907,
     "average_win_pct": 1.834,
-    "average_loss_pct": -3.587,
-    "profit_factor": 0.219,
-    "expectancy_R": -0.399
+    "average_loss_pct": -3.634,
+    "profit_factor": 0.233,
+    "expectancy_R": -0.382
   },
   "executed_by_year": {
     "2022": {
@@ -162,7 +162,7 @@
   },
   "portfolio_trade_status_counts": {
     "EXECUTED": 241,
-    "SKIPPED_MAX_POSITIONS": 78
+    "SKIPPED_MAX_POSITIONS": 77
   },
   "data_warnings": [
     "Current Nifty 500 membership creates survivorship bias.",
